@@ -1,0 +1,4 @@
+# Keep the reviewed bytes of source snapshots, embedded profiles and data.
+* -text
+*.cs diff=csharp
+

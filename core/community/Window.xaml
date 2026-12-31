@@ -1,0 +1,62 @@
+<!-- Copyright 2026 pika. SPDX-License-Identifier: Apache-2.0 -->
+<Grid xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Background="#F3F5F7"
+      TextElement.FontFamily="Microsoft YaHei UI" TextElement.Foreground="#203C45" TextElement.FontSize="14">
+ <Grid.Resources>
+  <SolidColorBrush x:Key="Accent" Color="#007C71"/>
+  <Style TargetType="Button">
+   <Setter Property="Background" Value="#D9EFEB"/><Setter Property="Foreground" Value="#075F59"/>
+   <Setter Property="Padding" Value="16,9"/><Setter Property="Cursor" Value="Hand"/>
+   <Setter Property="Template"><Setter.Value>
+    <ControlTemplate TargetType="Button">
+     <Border x:Name="Face" CornerRadius="7" Background="{TemplateBinding Background}" Padding="{TemplateBinding Padding}">
+      <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+     </Border>
+     <ControlTemplate.Triggers>
+      <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Face" Property="Opacity" Value=".84"/></Trigger>
+      <Trigger Property="IsPressed" Value="True"><Setter TargetName="Face" Property="Opacity" Value=".60"/></Trigger>
+     </ControlTemplate.Triggers>
+    </ControlTemplate>
+   </Setter.Value></Setter>
+  </Style>
+ </Grid.Resources>
+ <Grid.RowDefinitions><RowDefinition Height="78"/><RowDefinition Height="*"/><RowDefinition Height="48"/></Grid.RowDefinitions>
+ <DockPanel Margin="24,18,24,14">
+  <Button DockPanel.Dock="Right" x:Name="Listen" Content="开启试音" Background="{StaticResource Accent}" Foreground="White" Width="116"/>
+  <TextBlock VerticalAlignment="Center" FontSize="25" FontWeight="Bold">墨迹试音台</TextBlock>
+  <TextBlock VerticalAlignment="Center" Margin="16,5,0,0" Foreground="#58717B" x:Name="Identity"/>
+ </DockPanel>
+ <Grid Grid.Row="1" Margin="24,0">
+  <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="18"/><ColumnDefinition Width="280"/></Grid.ColumnDefinitions>
+  <Border Background="White" CornerRadius="12" Padding="20,18">
+   <Grid>
+    <Grid.RowDefinitions><RowDefinition Height="48"/><RowDefinition Height="*"/><RowDefinition Height="52"/></Grid.RowDefinitions>
+    <DockPanel>
+     <Button DockPanel.Dock="Right" x:Name="Clear" Height="34" Padding="13,4" Content="清空"/>
+     <TextBlock Margin="0,0,12,0" VerticalAlignment="Center">笔触</TextBlock>
+     <ComboBox x:Name="Brushes" Height="33" Padding="9,5" MaxDropDownHeight="320" Margin="0,0,15,0"/>
+    </DockPanel>
+    <Border Grid.Row="1" Background="#EDF6F4" CornerRadius="9" Margin="0,10,0,4">
+     <Grid>
+      <TextBlock x:Name="Hint" Foreground="#487F77" VerticalAlignment="Center" HorizontalAlignment="Center">用笔或鼠标在这里画线</TextBlock>
+      <Canvas x:Name="Paper" Cursor="Pen" Background="Transparent" ClipToBounds="True"/>
+     </Grid>
+    </Border>
+    <DockPanel Grid.Row="2" VerticalAlignment="Center">
+     <TextBlock Width="60" Text="音量" VerticalAlignment="Center"/>
+     <TextBlock DockPanel.Dock="Right" x:Name="Gain" TextAlignment="Right" Width="58" VerticalAlignment="Center"/>
+     <Slider x:Name="Volume" Minimum="0" Maximum="100" Value="35" IsSnapToTickEnabled="True" VerticalAlignment="Center"/>
+    </DockPanel>
+   </Grid>
+  </Border>
+  <Border Grid.Column="2" Background="White" CornerRadius="12" Padding="18,16,10,14">
+   <DockPanel>
+    <TextBlock DockPanel.Dock="Top" FontWeight="Bold" FontSize="16" Margin="0,0,0,12">笔触参数</TextBlock>
+    <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+     <StackPanel x:Name="Controls" Margin="0,0,10,0"/>
+    </ScrollViewer>
+   </DockPanel>
+  </Border>
+ </Grid>
+ <TextBlock Grid.Row="2" x:Name="State" Foreground="#58717B" VerticalAlignment="Center" Margin="26,0" TextTrimming="CharacterEllipsis"/>
+</Grid>

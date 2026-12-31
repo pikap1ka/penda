@@ -1,0 +1,36 @@
+# Local builds, generated recordings and editor state
+/out/
+[Bb]in/
+[Oo]bj/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.pdb
+*.exe
+*.dll
+*.zip
+*.log
+*.tmp
+*.bak
+*.wav
+*.pcm
+*.pfx
+*.p12
+*.key
+*.snk
+.env
+.env.*
+Thumbs.db
+.DS_Store
+
+# Per-machine device settings, test output, optional distribution assets
+/core/check/
+/device-sdk/my-pen.pendadevice
+Artwork/
+Sounds/
+Penda.ico
+Nylon.csv
+UI.1
+UI.2

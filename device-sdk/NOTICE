@@ -1,0 +1,9 @@
+Penda Device SDK 1.0
+Copyright 2026 pika
+
+The Penda.Device implementation (Decoder.cs and Profile.cs), the SDK build
+and test scripts, tests, accompanying documentation and synthetic profile
+are licensed under the GNU General Public License, version 3 only
+(GPL-3.0-only). See LICENSE. The synthetic profile contains no physical
+device database. The independent contract/ directory and Penda.Contracts
+are licensed under Apache License 2.0. See LICENSE-APACHE-2.0.

@@ -1,0 +1,23 @@
+Penda Core SDK 2.1
+Copyright 2026 pika
+
+Penda Core is licensed under the GNU General Public License, version 3
+only (GPL-3.0-only), with the section 7(b) attribution below. See LICENSE
+for the unmodified GPLv3 text and THIRD-PARTY.md for component scope.
+
+Author attribution under GPLv3 section 7(b)
+
+When conveying copies of the covered material or works containing it,
+preserve this attribution in the material or in the appropriate legal
+notices displayed by the work containing it:
+
+This software uses Penda Core, developed by pika.
+
+A notice accompanying the material is sufficient. No particular file
+name, startup screen, advertising credit or dedicated UI is required.
+
+Separate components under Apache License 2.0
+Penda.Contracts, InkDesk example and LocalPacks
+Copyright 2026 pika
+See LICENSE-APACHE-2.0 and THIRD-PARTY.md.
+

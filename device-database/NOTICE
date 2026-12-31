@@ -1,0 +1,30 @@
+Penda Device Database 1.0
+Copyright 2026-2027 pika for Penda's own contributions
+
+Penda 自有部分
+
+pika 以 Apache License 2.0 授权自己有权授权的新增编排、补充记录、说明和来源标注。完整文本见 LICENSES/Apache-2.0.txt。该授权不覆盖第三方内容，不就公开硬件事实主张排他权，也不授权分发官方客户端、品牌或美术。独立设备解码器的 GPLv3 许可另见该模块。
+
+Third-party materials retain their original terms. The Apache License applies
+only to original Penda contributions, to the extent owned by pika. No third-
+party rights are relicensed. See SOURCES.md and origins.csv for references.
+
+来源与修改说明（2027-01-01）
+
+本版把设备元数据和报文参数整理为可读、可直接修改的分隔文本，拆出两条按接口特判的记录，并增加逐行来源对照。原格式中的设备标签、量程和布局按项目字段整理，保留多编号、固件差异和识别顺序。三份文本就是程序读取的可编辑源数据，无需专用生成器。不含上游驱动、初始化指令、上游整份配置、反馈原文或用户档案。
+
+• libwacom（LW1、LW2）
+  部分设备元数据改编自 libwacom。Copyright © 2011 Red Hat, Inc.
+  保留同目录 NOTICE.txt 中的完整版权、许可和免责说明。未经事先书面许可，不得以 Red Hat 名称为该软件的分发作广告或宣传。
+
+• OpenTabletDriver（OTD1、OTD2）
+  OpenTabletDriver contributors 的公开配置用于核对基础表，并为被动表提供源数据。2027-01-01 核对的 Passive.txt 含经筛选、转换、去重并重新排序的 226 行以及另按公开提案补充的 1 行，生成过程、作者和版本见 SOURCES.md。两份上游项目的包许可声明为 LGPL-3.0-or-later。适用上游许可的内容继续按 GNU LGPL 第 3 版或其更新版本提供。源数据以可直接编辑的文本形式随附。完整许可见 LICENSES/LGPL-3.0.txt 与 LICENSES/GPL-3.0.txt。
+
+• VEIKK A50 和 S640 的 9 字节记录（OTD2-V1）
+  这两条表值直接取自上述固定版本的 OpenTabletDriver 设备配置。表内的 L 为本项目布局标记。宿主的接口筛选和输入报告检查不属于本数据表。
+
+• 公开提案与议题
+  PR5249、ISSUE3971 仅用于核对硬件参数，不包含原始附件和讨论内容。相应内容的权利仍归各贡献者。来源链接及不确定项见 SOURCES.md。
+
+来源对照只说明匹配依据，不代表每个匹配项均从相应项目复制，也不能单独证明获得了全部分发权限。再分发时请保留适用的上游声明、许可及修改记录。
+

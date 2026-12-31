@@ -1,0 +1,29 @@
+Penda Developer Edition
+Copyright 2026–2027 pika and respective contributors
+
+This software uses Penda Core, developed by pika.
+
+The root LICENSE is the unmodified GNU General Public License version 3.
+The client implementation in client/, its icon generator and the build script are
+licensed under GPL-3.0-only. When distributing their binaries, provide
+the complete corresponding source and keep the applicable notices.
+
+Penda Core and the Penda.Device implementation are GPL-3.0-only. See
+core/NOTICE, core/THIRD-PARTY.md and device-sdk/NOTICE. Preserve the
+Core attribution above under section 7(b).
+
+Penda.Contracts in both contract/ directories, the InkDesk example and
+core/tools/LocalPacks.cs are Apache-2.0. Retain the corresponding notices
+and Apache license texts when conveying these components.
+
+device-database/ is separate data. The Apache-2.0 grant covers only
+Penda's contributions. See device-database/NOTICE, NOTICE.txt, SOURCES.md,
+origins.csv and LICENSES/ in that directory for upstream terms and credits.
+
+The original panda illustrations, official logo and artwork, and optional
+sound bank are not included in this source tree. The separately provided
+artwork and sound files retain their own terms. No license to a trademark
+or permission to imply endorsement is granted by this notice. These
+reservations do not restrict the rights granted for the open source code,
+including the neutral graphics drawn by that code.
+
