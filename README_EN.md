@@ -2,6 +2,8 @@
 
 [中文](README.md) · [Security](SECURITY.md) · [License overview](NOTICE)
 
+Visit the **[official Penda website](https://pikap1ka.com/penda)** for stable releases, release notes and tutorials. This repository hosts the [open source Developer Edition](https://github.com/pikap1ka/penda/releases/tag/developer-edition). No ongoing maintenance is planned.
+
 Penda turns pen pressure, speed, contact and position into stereo drawing sounds. Try a brush with your mouse, tune its sound or integrate the engine into a drawing tool. You can build and test offline without a tablet, the official client or an external sound bank.
 
 To run the app, download **Penda-Developer-Edition-Windows.zip**, extract the entire archive and open PendaDeveloper.exe. The EXE file has a pen icon. The official package loads the panda artwork and window icon at runtime. The program is unsigned. Check the archive against SHA256SUMS.txt.

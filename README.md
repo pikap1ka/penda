@@ -2,6 +2,8 @@
 
 [English](README_EN.md) · [安全说明](SECURITY.md) · [许可范围](NOTICE)
 
+**[Penda 正式版官网](https://pikap1ka.com/penda)** 提供正式版下载、更新记录和使用教程。本仓库提供[开源开发版](https://github.com/pikap1ka/penda/releases/tag/developer-edition)，暂无持续维护计划。
+
 Penda 把数位笔的压感、笔速、落笔和位置转换成立体声笔触音效。你可以用鼠标在示例画布上试听，调整笔触音色，也可以把声音核心接到自己的绘画工具里。构建和离线测试都不需要数位板、官方客户端或外部音库。
 
 直接使用开发版时，下载 **Penda-Developer-Edition-Windows.zip**，完整解压后打开 PendaDeveloper.exe。EXE 文件使用钢笔图标。官方包启动后显示熊猫美术和窗口图标。程序未签名，下载后请对照 SHA256SUMS.txt 核对文件。
